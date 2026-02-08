@@ -1,0 +1,13 @@
+Build letest fully responsive next js web app with app router and sanity cms with schema files and structure for professional wild life photographer with framer motion schadcn and tailwind css, use three js and other library for making ui fluied and fully responsive with all the devices.
+make section as follows.
+1. Header floting with when click it get to the section with autohide.
+2. Hero with images carosal or videos in option in sanity schema and with one button to getting start.
+3. Galary with catagory birds, wild animals, raptile and and other.for example when click on the catagory it then route the birds page with the gallery of many species of birds with the name and little story. and when ckick on that spacific bird it should route to that spacific bird page with description, place, where to find, when clicked and all the gallery of photographs of that spacific bird.  
+4. Videos with catogory same like galaries with lil story and preview. when on the page.when ckick it should run on the website or option in sanity to schema define offline video file.
+5. About page with the photographers pictures like 3 or more and video and picture with sotry with awards and achivements, articles and books published.
+6. Contacts with form inquiery google map office address. 
+7. Add random components with picture and videos to showcase the work of the photographer.
+8.  Use only sanity cms for server to fetch data.
+Only make sanity cms to fetch data from and change the component files accordingly. 
+make sanity schema files for the videos,text, about and images and also for the cover images. 
+9. Make light mode and dark mode.
